@@ -78,8 +78,8 @@ importers:
         specifier: ^19.0.0
         version: 19.3.1(react@19.3.1)
       socket.io-client:
-        specifier: 4.8.1
-        version: 4.8.1(supports-color@8.1.1)
+        specifier: 4.8.4
+        version: 4.8.4(supports-color@8.1.1)
     devDependencies:
       '@eslint/eslintrc':
         specifier: ^3
@@ -3065,15 +3065,6 @@ packages:
       supports-color:
         optional: true
 
-  debug@4.3.7:
-    resolution: {integrity: sha512-Er2nc/H7RrMXZBFCEim6TCmMk02Z8vLC2Rbi1KEBggpo0fS6l0S1nnapwmIi3yW/+GOJap1Krg4w0Hg80oCqgQ==}
-    engines: {node: '>=6.0'}
-    peerDependencies:
-      supports-color: '*'
-    peerDependenciesMeta:
-      supports-color:
-        optional: true
-
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
     engines: {node: '>=6.0'}
@@ -5876,10 +5867,6 @@ packages:
   socket.io-adapter@2.5.8:
     resolution: {integrity: sha512-6Oy52pbg+kvdCVvjcN+FnY7BvxZ7cIHNScbvztT/It5d0vbwoJoVZmF2gjJmnV0/4WlXRfG15zc45ySk9Ah8bw==}
 
-  socket.io-client@4.8.1:
-    resolution: {integrity: sha512-hJVXfu3E28NmzGk8o1sHhN3om52tRvwYeidbj7xKy2eIIse5IoKX3USlS6Tqt3BHAtflLIkCQBkzVrEEfWUyYQ==}
-    engines: {node: '>=10.0.0'}
-
   socket.io-client@4.8.4:
     resolution: {integrity: sha512-7wjKAvVXYOJsbmUgkWbnhPD4bFpkqrUR0++XOjpGFmqDqsqV1CI93VTraeExLxpjxEqrWgFoSRZu1ihjLWfkAA==}
     engines: {node: '>=10.0.0'}
@@ -7039,7 +7026,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.7
-      '@babel/traverse': 7.29.15(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -7074,7 +7061,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.7
-      '@babel/traverse': 7.29.15(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -7396,7 +7383,7 @@ snapshots:
   '@babel/plugin-transform-modules-amd@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.7
     transitivePeerDependencies:
       - supports-color
@@ -7412,17 +7399,17 @@ snapshots:
   '@babel/plugin-transform-modules-systemjs@7.29.15(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.7
-      '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.15(supports-color@8.1.1)
+      '@babel/helper-validator-identifier': 7.29.20
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/plugin-transform-modules-umd@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.7
     transitivePeerDependencies:
       - supports-color
@@ -7638,11 +7625,11 @@ snapshots:
 
   '@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/compat-data': 7.29.7
+      '@babel/compat-data': 7.29.17
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.7
-      '@babel/helper-validator-option': 7.29.7
+      '@babel/helper-validator-option': 7.29.17
       '@babel/plugin-bugfix-firefox-class-in-computed-class-key': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-bugfix-safari-class-field-initializer-scope': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))
       '@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))
@@ -7724,7 +7711,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.7
-      '@babel/types': 7.29.15
+      '@babel/types': 7.29.20
       esutils: 2.0.3
 
   '@babel/preset-react@7.29.7(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
@@ -10271,12 +10258,6 @@ snapshots:
     optionalDependencies:
       supports-color: 8.1.1
 
-  debug@4.3.7(supports-color@8.1.1):
-    dependencies:
-      ms: 2.1.3
-    optionalDependencies:
-      supports-color: 8.1.1
-
   debug@4.4.3(supports-color@8.1.1):
     dependencies:
       ms: 2.1.3
@@ -12527,7 +12508,7 @@ snapshots:
   metro-source-map@0.81.5(supports-color@8.1.1):
     dependencies:
       '@babel/traverse': 7.29.15(supports-color@8.1.1)
-      '@babel/traverse--for-generate-function-map': '@babel/traverse@7.29.15(supports-color@8.1.1)'
+      '@babel/traverse--for-generate-function-map': '@babel/traverse@7.29.20(supports-color@8.1.1)'
       '@babel/types': 7.29.15
       flow-enums-runtime: 0.0.6
       invariant: 2.2.4
@@ -13811,17 +13792,6 @@ snapshots:
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       ws: 8.21.3
-    transitivePeerDependencies:
-      - bufferutil
-      - supports-color
-      - utf-8-validate
-
-  socket.io-client@4.8.1(supports-color@8.1.1):
-    dependencies:
-      '@socket.io/component-emitter': 3.1.2
-      debug: 4.3.7(supports-color@8.1.1)
-      engine.io-client: 6.6.8(supports-color@8.1.1)
-      socket.io-parser: 4.2.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
