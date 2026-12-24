@@ -169,8 +169,8 @@ importers:
         specifier: 0.76.7
         version: 0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1)
       react-native-gesture-handler:
-        specifier: ~2.20.2
-        version: 2.20.2(react-native@0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+        specifier: ~2.33.0
+        version: 2.33.1(react-native@0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       react-native-reanimated:
         specifier: ~3.16.1
         version: 3.16.7(@babel/core@7.29.21(supports-color@8.1.1))(react-native@0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)
@@ -2077,6 +2077,9 @@ packages:
 
   '@types/react-test-renderer@18.3.2':
     resolution: {integrity: sha512-s2/lUZPysTX2PTrVti1ct0rnu0GPmj00fhBsRsvnzms1Q8fX61/npEjF35l5EhKD/P9BHIQBTEXTXhNad4vsUQ==}
+
+  '@types/react-test-renderer@19.3.1':
+    resolution: {integrity: sha512-9AwMfeBOcXsN5kC4oAauNTOKEwqLHtc69tkJC2CihQ5fCELDwzfQvookvtyaxm6i+vc5LLD0V5OLB8arzY8Smw==}
 
   '@types/react@18.3.31':
     resolution: {integrity: sha512-vfEqpXTvwT91yhmwdfouStN2hSKwTvyRs8qpLfADyrq/kxDw0hZM7Wk9Ug1FELj8hIby+S/+kQCSRFF32nv2Qw==}
@@ -5459,8 +5462,8 @@ packages:
   react-is@19.3.1:
     resolution: {integrity: sha512-RRieF6IyxQBkcK6pP8xOHprLTPW6QjRkbGdImtqNme+/hYVwCZkLQLdlZGOhUqXwkS9IEynaGvPJtv6XB/cz0Q==}
 
-  react-native-gesture-handler@2.20.2:
-    resolution: {integrity: sha512-HqzFpFczV4qCnwKlvSAvpzEXisL+Z9fsR08YV5LfJDkzuArMhBu2sOoSPUF/K62PCoAb+ObGlTC83TKHfUd0vg==}
+  react-native-gesture-handler@2.33.1:
+    resolution: {integrity: sha512-oSRHDhvPGR7jVpnTfLHEPHLzfymBH3eMa65YuvgzzbIne+G0gx38HP6bK3+ufnf+z4oCHdefZMaI+RUIgIP1DQ==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -9141,6 +9144,10 @@ snapshots:
       '@types/react': 19.0.8
 
   '@types/react-test-renderer@18.3.2':
+    dependencies:
+      '@types/react': 18.3.31
+
+  '@types/react-test-renderer@19.3.1':
     dependencies:
       '@types/react': 18.3.31
 
@@ -13278,12 +13285,12 @@ snapshots:
 
   react-is@19.3.1: {}
 
-  react-native-gesture-handler@2.20.2(react-native@0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1):
+  react-native-gesture-handler@2.33.1(react-native@0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1):
     dependencies:
       '@egjs/hammerjs': 2.0.17
+      '@types/react-test-renderer': 19.3.1
       hoist-non-react-statics: 3.3.2
       invariant: 2.2.4
-      prop-types: 15.8.1
       react: 18.3.1
       react-native: 0.76.7(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.14(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1)
 
